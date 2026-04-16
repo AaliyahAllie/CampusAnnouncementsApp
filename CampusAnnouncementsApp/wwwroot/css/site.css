@@ -1,0 +1,107 @@
+/* General Page Styling */
+body {
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #4e73df;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #2e59d9;
+    }
+
+/* Card Style for Announcements */
+.announcement-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .announcement-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    }
+
+/* Announcement Title */
+.announcement-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #4e73df;
+}
+
+/* Announcement Date */
+.announcement-date {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+/* Forms */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+/* Footer */
+.footer {
+    background-color: #fff;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}
+
+/* Center Content */
+.text-center {
+    margin-top: 40px;
+}
+/* Sticky Footer Fix */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #fff;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}

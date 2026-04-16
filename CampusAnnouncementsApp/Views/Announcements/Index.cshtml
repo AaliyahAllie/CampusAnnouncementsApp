@@ -1,0 +1,15 @@
+﻿@model List<CampusAnnouncementsApp.Models.Announcement>
+
+<h2 class="mb-4">Campus Announcements</h2>
+
+<a class="btn btn-primary mb-3" asp-action="Create">+ Add Announcement</a>
+
+@foreach (var item in Model)
+{
+    <div class="announcement-card">
+        <div class="announcement-title">@item.Title</div>
+        <p>@item.Message</p>
+        <div class="announcement-date">@item.PostedDate</div>
+        <a asp-action="Details" asp-route-id="@item.Id">Read More</a>
+    </div>
+}
